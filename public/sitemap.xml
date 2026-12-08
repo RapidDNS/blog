@@ -4,13 +4,19 @@
 
   <url>
     <loc>https://blog.rapiddns.io/posts/</loc>
-    <lastmod>2026-11-25T00:00:00+08:00</lastmod>
+    <lastmod>2026-12-08T00:00:00+08:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://blog.rapiddns.io/posts/ranked-subdomain-wordlists/</loc>
+    <lastmod>2026-12-08T00:00:00+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://blog.rapiddns.io/</loc>
-    <lastmod>2026-11-25T00:00:00+08:00</lastmod>
+    <lastmod>2026-12-08T00:00:00+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -23,6 +29,12 @@
   <url>
     <loc>https://blog.rapiddns.io/posts/ai-bug-bounty-pipeline/</loc>
     <lastmod>2026-08-17T21:19:00+08:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://blog.rapiddns.io/posts/rapiddns-pro-search-guide/</loc>
+    <lastmod>2026-12-08T00:00:00+08:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
